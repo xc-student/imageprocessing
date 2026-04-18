@@ -1,0 +1,10 @@
+category,image_name,stem,path,iou,dice,precision,pred_area,gt_area,difficulty
+PMY,MMY 2K-PBC Train (766).png,MMY 2K-PBC Train (766),D:\imageprocessing\Naturalize_Dataset\Naturalize Dataset\PMY\MMY 2K-PBC Train (766).png,0.9962365248453148,0.9981147148106726,1.0,15618,15677,easy
+PMY,MMY 2K-PBC Train (774).png,MMY 2K-PBC Train (774),D:\imageprocessing\Naturalize_Dataset\Naturalize Dataset\PMY\MMY 2K-PBC Train (774).png,0.9961722488038277,0.9980824544582934,1.0,15615,15675,easy
+PMY,MMY 2K-PBC Train (609).png,MMY 2K-PBC Train (609),D:\imageprocessing\Naturalize_Dataset\Naturalize Dataset\PMY\MMY 2K-PBC Train (609).png,0.9958572339069471,0.9979243174197668,1.0,15625,15690,easy
+PMY,MMY 2K-PBC Train (1081).png,MMY 2K-PBC Train (1081),D:\imageprocessing\Naturalize_Dataset\Naturalize Dataset\PMY\MMY 2K-PBC Train (1081).png,0.9463087248322147,0.9724137931034482,1.0,29046,30694,medium
+PMY,MMY 2K-PBC Train (1401).png,MMY 2K-PBC Train (1401),D:\imageprocessing\Naturalize_Dataset\Naturalize Dataset\PMY\MMY 2K-PBC Train (1401).png,0.9615746734141462,0.9804109794510274,1.0,16341,16994,medium
+PMY,MMY 2K-PBC Train (559).png,MMY 2K-PBC Train (559),D:\imageprocessing\Naturalize_Dataset\Naturalize Dataset\PMY\MMY 2K-PBC Train (559).png,0.9719004308281475,0.9857500060689923,1.0,20303,20890,medium
+PMY,MMY 2K-PBC Train (502).png,MMY 2K-PBC Train (502),D:\imageprocessing\Naturalize_Dataset\Naturalize Dataset\PMY\MMY 2K-PBC Train (502).png,0.9200492004920049,0.9583600256245997,1.0,17952,19512,hard
+PMY,MMY 2K-PBC Train (101).png,MMY 2K-PBC Train (101),D:\imageprocessing\Naturalize_Dataset\Naturalize Dataset\PMY\MMY 2K-PBC Train (101).png,0.8699899667317949,0.9304755450129899,1.0,16475,18937,hard
+PMY,MMY 2K-PBC Train (44).png,MMY 2K-PBC Train (44),D:\imageprocessing\Naturalize_Dataset\Naturalize Dataset\PMY\MMY 2K-PBC Train (44).png,0.6863908984109318,0.8140353450172325,0.6863908984109318,16173,11101,hard
